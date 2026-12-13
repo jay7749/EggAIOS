@@ -1,0 +1,8 @@
+EggAIOS (multi-AI coordination core)
+Copyright 2026 jay7749 and EggAIOS contributors
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+No third-party source code is bundled. Python dependencies are installed from PyPI with pinned hashes
+(requirements.lock); see THIRD_PARTY_LICENSES.md. "OpenAI", "Codex", "Anthropic", "Claude", "Google",
+"Antigravity" are trademarks of their owners; this project is independent and not affiliated with or endorsed by them.
